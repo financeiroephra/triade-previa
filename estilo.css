@@ -1,0 +1,31 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#0A0916;color:#fff;font:400 17px/1.55 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(90% 420px at 12% 0,rgba(81,20,206,.42),transparent 70%),radial-gradient(80% 380px at 92% 40px,rgba(62,120,254,.26),transparent 70%);background-repeat:no-repeat}
+main{width:100%;max-width:760px;margin:0 auto;padding:24px 16px 56px;text-align:center}
+.logo{height:44px;width:auto;display:block;margin:0 auto 20px}
+.aviso{display:inline-block;margin:0 0 18px;padding:7px 14px;border:1px solid rgba(81,223,167,.45);border-radius:10px;color:#51DFA7;font-size:15px;font-weight:600;line-height:1.4}
+h1{margin:0 auto 12px;max-width:640px;font:800 clamp(26px,6.4vw,40px)/1.16 "Plus Jakarta Sans","Inter",sans-serif;letter-spacing:-.03em;text-wrap:balance}
+.apoio{margin:0 auto 24px;max-width:560px;color:#B9B5D6;font-size:18px;text-wrap:balance}
+/* A altura fixa em 16:9 mostra só o vídeo: o player da Ephra põe um botão de checkout embaixo
+   dele, e aqui quem cobra é o botão da página. */
+.video{aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#000;box-shadow:0 18px 50px -12px rgba(81,20,206,.6)}
+.video img{width:100%;height:100%;object-fit:cover;display:block}
+.oferta{margin:24px auto 0;padding:24px 20px;max-width:560px;background:#fff;color:#0E1116;border-radius:16px}
+ul{margin:0 0 20px;padding:0;list-style:none;text-align:left}
+li{position:relative;padding:0 0 14px 34px}
+li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:#51DFA7}
+li::after{content:"";position:absolute;left:8px;top:7px;width:6px;height:10px;border:solid #053B2A;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+li strong{display:block;font-weight:700;line-height:1.4}
+li span{display:block;color:#4B5563;font-size:16px;line-height:1.5}
+.preco{margin:0 0 16px;padding-top:18px;border-top:1px solid #E4E6ED}
+.preco span{display:block;color:#4B5563;font-size:15px}
+.preco strong{font:800 40px/1.1 "Plus Jakarta Sans","Inter",sans-serif;letter-spacing:-.03em}
+button{font-family:inherit;cursor:pointer}
+.sim,.nao,.nota,.aviso{text-wrap:balance}
+.sim{width:100%;padding:18px 16px;border:0;border-radius:12px;background:linear-gradient(100deg,#4A0FBF,#5114CE 44%,#3568E0);color:#fff;font-size:18px;font-weight:700;line-height:1.3;box-shadow:0 8px 24px -6px rgba(81,20,206,.55)}
+.sim:hover{filter:brightness(1.12)}
+.nota{margin:14px 0 0;color:#4B5563;font-size:14px;line-height:1.5}
+.nao{margin:14px 0 0;min-height:44px;padding:8px;border:0;background:none;color:#4B5563;font-size:15px;line-height:1.4;text-decoration:underline}
+button:focus-visible{outline:3px solid #3E78FE;outline-offset:3px}
+.video video{width:100%;height:100%;display:block;background:#000}
+.previa{margin:0;padding:10px 16px;background:#51DFA7;color:#053B2A;font-size:14px;font-weight:600;text-align:center}
